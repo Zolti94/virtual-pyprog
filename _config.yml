@@ -17,7 +17,7 @@ latex:
 
 # Information about where the book exists on the web
 repository:
-  url: https://github.com/hag007/virtual-pyprog  # Online location of your book
+  url: https://github.com/Zolti94/virtual-pyprog  # Online location of your book
   branch: master  # Which branch of the repository should be used when creating links (optional)
 
 # Add GitHub buttons to your book
@@ -25,8 +25,6 @@ repository:
 html:
   use_issues_button: true
   use_repository_button: true
-  extra_css:
-    - custom.css
 
 launch_buttons:
   notebook_interface: "jupyterlab"  # or "classic"
@@ -39,6 +37,4 @@ sphinx:
     - sphinx_togglebutton
   config:
     togglebutton_hint: "הציגו בהרחבה"
-    togglebutton_hide_hint: "סגרו"
-    html_static_path:
-      - "utils"
+    togglebutton_hint_hide: "סגרו"
