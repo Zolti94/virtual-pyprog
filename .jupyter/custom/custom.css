@@ -1,0 +1,42 @@
+/* Hebrew course material in JupyterLab, including MyST and quiz output. */
+.jp-Notebook .jp-MarkdownCell .jp-InputArea-output,
+.jp-Notebook .jp-MarkdownCell :is(h1, h2, h3, h4, h5, h6, p, ol, ul, li, blockquote, details, summary, table, th, td),
+.jp-Notebook .jp-MarkdownOutput,
+.jp-Notebook .jp-RenderedMarkdown,
+.jp-Notebook .Quiz {
+  direction: rtl;
+  text-align: right;
+}
+
+.jp-Notebook .jp-MarkdownCell :is(th, td),
+.jp-Notebook .Quiz :is(p, li, div) {
+  text-align: start;
+}
+
+.jp-Notebook .jp-MarkdownCell :is(ol, ul) {
+  padding-inline-start: 2em;
+  padding-inline-end: 0;
+}
+
+.jp-Notebook .jp-MarkdownCell :is(code, pre, kbd),
+.jp-Notebook .Quiz :is(code, pre),
+.jp-Notebook .jp-CodeCell .cm-content,
+.jp-Notebook .jp-OutputArea pre,
+.jp-Notebook .dataframe {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
+}
+
+.jp-Notebook .jp-MarkdownCell .cm-line {
+  unicode-bidi: plaintext;
+}
+
+.jp-Notebook .Quiz :is(button, .MCButton, .Feedback) {
+  direction: rtl;
+  text-align: right;
+}
+
+.jp-Notebook .Quiz .MCButton {
+  justify-content: flex-start;
+}

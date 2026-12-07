@@ -5,3 +5,8 @@ _static/videos/*
 */.ipynb_checkpoints
 **/__pycache__/
 not_existing_file.txt
+
+.venv/
+new_output_file.txt
+.jupyter/lab/
+.jupyter/migrated

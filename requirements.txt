@@ -4,3 +4,5 @@ numpy
 pandas
 imageio
 JupyterQuiz
+jupyterlab>=4.1,<5
+jupyterlab-myst>=2,<3

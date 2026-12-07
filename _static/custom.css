@@ -1,5 +1,5 @@
 /* rtl.css */
-p, li, ul, h1, h2, h3, h4 {
+.bd-article, .bd-sidebar-primary .nav, .bd-sidebar-secondary .nav {
     direction: rtl; 
     text-align: right;
 }
@@ -52,9 +52,7 @@ p, li, ul, h1, h2, h3, h4 {
 }
 
 /* Fix tables for RTL (Hebrew / Arabic) content */
-table.docutils,
-div.table-wrapper,
-table {
+table.docutils {
   direction: rtl;         /* Make table RTL */
   text-align: right;      /* Align text properly */
 }
@@ -199,3 +197,28 @@ html, body { overflow-x: hidden; }
 
 
 
+
+/* Keep Python expressions, tracebacks and tabular code output in reading order. */
+.bd-article :is(code, pre, kbd, .highlight, .dataframe) {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
+}
+
+.bd-article :is(ul, ol) {
+  padding-inline-start: 2em;
+  padding-inline-end: 0;
+}
+
+.bd-article table.docutils :is(th, td) {
+  text-align: start;
+}
+
+.bd-article .Quiz :is(button, .MCButton, .Feedback) {
+  direction: rtl;
+  text-align: right;
+}
+
+.bd-article .Quiz .MCButton {
+  justify-content: flex-start;
+}
