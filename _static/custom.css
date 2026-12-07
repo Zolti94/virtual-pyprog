@@ -214,7 +214,11 @@ html, body { overflow-x: hidden; }
   text-align: start;
 }
 
-.bd-article .Quiz :is(button, .Feedback) {
+.bd-article .Quiz :is(button, .MCButton, .Feedback) {
   direction: rtl;
   text-align: right;
+}
+
+.bd-article .Quiz .MCButton {
+  justify-content: flex-start;
 }

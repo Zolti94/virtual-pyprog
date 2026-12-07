@@ -32,7 +32,11 @@
   unicode-bidi: plaintext;
 }
 
-.jp-Notebook .Quiz :is(button, .Feedback) {
+.jp-Notebook .Quiz :is(button, .MCButton, .Feedback) {
   direction: rtl;
   text-align: right;
+}
+
+.jp-Notebook .Quiz .MCButton {
+  justify-content: flex-start;
 }
